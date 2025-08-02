@@ -3,21 +3,21 @@ import { ChevronLeft, ChevronRight, Play, Pause, ArrowRight } from "lucide-react
 
 const slides = [
   {
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1920&h=1080&fit=crop",
+    image: "/src/assets/hero-1.jpeg",
     title: "Achieve unparalleled scalability & growth.",
     description: "Understand your core strengths better to boost your revenue through our process analytics services.",
     accent: "from-blue-600 to-purple-600",
     textAccent: "text-blue-400"
   },
   {
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1920&h=1080&fit=crop",
+    image: "/src/assets/hero-2.jpeg",
     title: "Flexible and cost-effective project-based consulting",
     description: "Tailor-made solutions for your time & budget specific projects.",
     accent: "from-emerald-600 to-teal-600",
     textAccent: "text-emerald-400"
   },
   {
-    image: "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=1920&h=1080&fit=crop",
+    image: "/src/assets/hero-3.jpeg",
     title: "Gain better visualization and interpretation of your business' data.",
     description: "Be data-empowered and have more control over the entire business flow and workflow.",
     accent: "from-orange-600 to-red-600",
@@ -202,7 +202,7 @@ export default function Hero() {
         <div className="container mx-auto px-4 sm:px-6 md:px-8 lg:px-16">
           <div className="max-w-4xl">
             {/* Animated accent line */}
-            <div className={`w-12 sm:w-16 lg:w-20 h-0.5 sm:h-1 bg-gradient-to-r ${currentSlideData.accent} mb-4 sm:mb-6 lg:mb-8 transform transition-all duration-1000`} />
+            <div className="w-12 sm:w-16 lg:w-20 h-0.5 sm:h-1 bg-white mb-4 sm:mb-6 lg:mb-8" />
             
             {/* Title with responsive typography */}
             <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-light leading-tight mb-4 sm:mb-6 lg:mb-8 tracking-tight">
